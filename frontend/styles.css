@@ -1,9 +1,33 @@
 header {
     text-align: center;
-    padding: 50px;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 5px;
+    background: rgb(153, 15, 15);
+    color: white;
+    line-height: 1.5em;
 }
 nav {
     text-align: center;
-    word-spacing: 20px;
+    color: azure;
+    word-spacing: 30px;
     padding: 10px;
+}
+body {
+    background-color: lightgray;
+}
+h1{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h2{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h3{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+section{
+    background-color: rgb(185, 190, 196);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
 }
