@@ -23,3 +23,6 @@ new amenities and services to offer, and being able to reserve rooms for events 
 
 # Languages and Tools Used for Development:
     - Javascript, CSS, HTML, Node.js.
+
+# How To View:
+    - Within the frontend folder, there is an index.html file used as the main or active file. Cast that file to view the website properly.
