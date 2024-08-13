@@ -31,3 +31,22 @@ section{
     margin: 20px;
     border-radius: 10px;
 }
+ul{
+    margin: 0;
+    padding: 0;
+}
+li{
+    display: block;
+    width: 100px;
+    margin: 6px;
+    border-radius: 2px;
+}
+a{
+    background-color:darkred ;
+    color: azure;
+    display: block;
+}
+a:hover{
+    color: bisque;
+    background-color: aqua;
+}
