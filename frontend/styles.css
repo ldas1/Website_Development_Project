@@ -31,22 +31,28 @@ section{
     margin: 20px;
     border-radius: 10px;
 }
+nav {
+    text-align: center;
+}
 ul{
     margin: 0;
     padding: 0;
+    list-style: none;
+    display: inline-block;
 }
 li{
-    display: block;
+    display: inline-block;
     width: 100px;
-    margin: 6px;
+    margin-left: 6px;
     border-radius: 2px;
 }
 a{
     background-color:darkred ;
     color: azure;
     display: block;
+
 }
 a:hover{
     color: bisque;
-    background-color: aqua;
+    background-color: rgb(73, 2, 2)
 }
